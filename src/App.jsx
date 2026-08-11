@@ -10,7 +10,7 @@ export default function App(){
 
     const [currentWord, setCurrentWord] = useState(words[Math.floor(Math.random()*words.length)])
 
-    console.log(currentWord)
+    // console.log(currentWord)
 
     const eachLetter = [...currentWord]
 
@@ -31,7 +31,7 @@ export default function App(){
     const isGameOver = isGameWon || isGameLost 
     // console.log(isGameOver)
 
-    console.log(isGameWon);
+    // console.log(isGameWon);
 
     const alphabets = 'abcdefghijklmnopqrstuvwxyz'
 
